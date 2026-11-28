@@ -1,8 +1,14 @@
+
 {
-  "minimum_supported_version": "1.0.2",
-  "latest_version": "1.0.2",
-  "force_update": true,
-  "update_url": "https://apkpure.com/sounza/com.sounza.app",
-  "ads_enabled": false,
-  "message": "يتوفر إصدار جديد من تطبيق Sounza. يرجى تحديث التطبيق إلى أحدث إصدار لمواصلة الاستماع إلى ملفاتك الصوتية"
+  "enabled": true,
+  "invitation_codes": {
+    "3030": "full_access",
+    "1010": "full_access",
+    "5060": "full_access",
+    "0000": "reading_mode",
+    "2003": "full_access"
+  },
+  "invitation_urls": [],
+  "default_mode": "deny",
+  "enableads": true
 }
