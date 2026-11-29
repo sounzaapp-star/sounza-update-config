@@ -10,5 +10,5 @@
   },
   "invitation_urls": [],
   "default_mode": "deny",
-  "enableads": false
+  "enableads": true
 }
